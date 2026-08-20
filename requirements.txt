@@ -1,0 +1,2 @@
+# Task 1 ingest uses Python 3.10+ stdlib only (csv, sqlite3, json, re, datetime).
+# No pip packages required for: python etl/ingest_people.py
