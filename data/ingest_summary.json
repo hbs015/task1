@@ -1,0 +1,32 @@
+{
+  "raw_counts": {
+    "naukri_rows_kept": 42,
+    "gig_rows_kept": 31,
+    "cbnexus_rows_kept": 30,
+    "total_source_rows": 103
+  },
+  "people": 55,
+  "multi_source": 30,
+  "all_three": 15,
+  "by_source_combo": {
+    "cbnexus + gig + naukri": 15,
+    "naukri": 15,
+    "cbnexus + naukri": 10,
+    "cbnexus + gig": 5,
+    "gig": 10
+  },
+  "issue_count": 75,
+  "issue_types": {
+    "ctc_unit_inr": 21,
+    "ctc_unit_lakhs": 21,
+    "date_format": 11,
+    "email_case": 10,
+    "name_merge": 5,
+    "same_name_not_merged": 2,
+    "initials_name": 1,
+    "alt_email": 1,
+    "empty_row": 1,
+    "shifted_columns": 1,
+    "duplicate_header": 1
+  }
+}
